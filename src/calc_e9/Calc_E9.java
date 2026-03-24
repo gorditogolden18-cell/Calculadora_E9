@@ -24,7 +24,7 @@ public class Calc_E9 {
         if (opcion == 1) {
           //  op = new Suma(n1, n2);
         } else if (opcion == 2) {
-         //   op = new Resta(n1, n2);
+           op = new resta25(n1, n2);
         } else {
             System.out.println("Opción inválida.");
             return;
